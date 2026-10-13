@@ -1,0 +1,2 @@
+/usr/bin/ar qc libai_chat_sdk.a CMakeFiles/ai_chat_sdk.dir/src/chatSDK.cc.o CMakeFiles/ai_chat_sdk.dir/src/chatgptprovider.cc.o CMakeFiles/ai_chat_sdk.dir/src/datamanager.cc.o CMakeFiles/ai_chat_sdk.dir/src/deepseekprovider.cc.o CMakeFiles/ai_chat_sdk.dir/src/geminiprovider.cc.o CMakeFiles/ai_chat_sdk.dir/src/llmmanager.cc.o CMakeFiles/ai_chat_sdk.dir/src/main.cc.o CMakeFiles/ai_chat_sdk.dir/src/ollamallmprovider.cc.o CMakeFiles/ai_chat_sdk.dir/src/sessionmanager.cc.o CMakeFiles/ai_chat_sdk.dir/src/util/logger.cc.o
+/usr/bin/ranlib libai_chat_sdk.a

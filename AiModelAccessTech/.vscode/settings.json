@@ -1,0 +1,4 @@
+{
+    "clangd.path": "/home/zpk/.cache/clangd/bin/clangd",
+    "cmake.sourceDirectory": "/home/zpk/ai-model-access-tech/AiModelAccessTech/ChatServer"
+}

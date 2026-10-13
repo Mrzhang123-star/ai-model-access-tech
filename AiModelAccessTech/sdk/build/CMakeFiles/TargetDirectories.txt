@@ -1,0 +1,7 @@
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/ai_chat_sdk.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/edit_cache.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/rebuild_cache.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/list_install_components.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/install.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/install/local.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/sdk/build/CMakeFiles/install/strip.dir

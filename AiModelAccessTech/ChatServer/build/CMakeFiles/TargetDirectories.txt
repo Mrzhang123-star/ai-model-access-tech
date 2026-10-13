@@ -1,0 +1,3 @@
+/home/zpk/ai-model-access-tech/AiModelAccessTech/ChatServer/build/CMakeFiles/AIChatServer.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/ChatServer/build/CMakeFiles/edit_cache.dir
+/home/zpk/ai-model-access-tech/AiModelAccessTech/ChatServer/build/CMakeFiles/rebuild_cache.dir
